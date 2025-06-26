@@ -99,3 +99,9 @@
 [submodule "WebAwesomePro"]
 	path = WebAwesomePro
 	url = https://github.com/JWebMP/WebAwesomePro.git
+[submodule "AgGrid"]
+	path = AgGrid
+	url = https://github.com/JWebMP/AgGrid.git
+[submodule "AgGridEnterprise"]
+	path = AgGridEnterprise
+	url = https://github.com/JWebMP/AgGridEnterprise.git
