@@ -105,3 +105,9 @@
 [submodule "AgGridEnterprise"]
 	path = AgGridEnterprise
 	url = https://github.com/JWebMP/AgGridEnterprise.git
+[submodule "AgCharts"]
+	path = AgCharts
+	url = https://github.com/GedMarc/AGCharts.git
+[submodule "AgChartsEnterprise"]
+	path = AgChartsEnterprise
+	url = https://github.com/GedMarc/AGCharts-Enterprise.git
