@@ -70,16 +70,6 @@
 [submodule "ChartJS"]
 	path = ChartJS
 	url = https://github.com/JWebMP/ChartJS.git
-[submodule "Gallery"]
-	path = Gallery
-	url = https://github.com/JWebMP/Gallery.git
-[submodule "FileUpload-JQuery"]
-	path = FileUpload-JQuery
-	url = https://github.com/JWebMP/FileUpload-JQuery.git
-[submodule "BootstrapAngular"]
-	path = BootstrapAngular
-	url = https://github.com/JWebMP/BootstrapAngular.git
-	branch = master
 [submodule "AngularForms"]
 	path = AngularForms
 	url = https://github.com/JWebMP/AngularForms.git
