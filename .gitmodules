@@ -76,13 +76,13 @@
 	branch = master
 [submodule "AngularFileUpload"]
 	path = AngularFileUpload
-	url = https://github.com/GedMarc/AngularFileUpload.git
+	url = https://github.com/JWebMP/AngularFileUpload.git
 [submodule "AngularMaterial"]
 	path = AngularMaterial
 	url = https://github.com/JWebMP/AngularMaterial.git
 [submodule "AngularColorPicker"]
 	path = AngularColorPicker
-	url = https://github.com/GedMarc/JWebMP-NgxColorPicker.git
+	url = https://github.com/JWebMP/JWebMP-NgxColorPicker.git
 [submodule "WebAwesome"]
 	path = WebAwesome
 	url = https://github.com/JWebMP/WebAwesome.git
